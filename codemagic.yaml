@@ -9,11 +9,11 @@ workflows:
       java: 17
 
     scripts:
-      - name: Extract Android project
-        script: |
-          unzip -o ATELIER_NOIR_Android_Project.zip
-          cd ATELIER_NOIR_Android_Project
-          gradle wrapper --gradle-version 8.9
+  - name: Extract Android project
+    script: |
+      unzip -o ATELIER_NOIR_Android_Project_Luxury_UI_v2.zip
+      cd ATELIER_NOIR_Android_Project_Luxury_UI_v2
+      gradle wrapper --gradle-version 8.9
 
       - name: Build APK
         script: |
