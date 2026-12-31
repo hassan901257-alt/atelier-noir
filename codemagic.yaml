@@ -11,14 +11,14 @@ workflows:
       - name: Extract Android project
         script: |
           unzip -o ATELIER_NOIR_Android_Project_Luxury_UI_v2.zip
-          cd ATELIER_NOIR_Android_Project_Luxury_UI_v2
+          cd ATELIER_NOIR_Android_Project
           gradle wrapper --gradle-version 8.9
 
       - name: Build APK
         script: |
-          cd ATELIER_NOIR_Android_Project_Luxury_UI_v2
+          cd ATELIER_NOIR_Android_Project
           chmod +x gradlew
           ./gradlew assembleDebug
 
     artifacts:
-      - ATELIER_NOIR_Android_Project_Luxury_UI_v2/app/build/outputs/apk/debug/app-debug.apk
+      - ATELIER_NOIR_Android_Project/app/build/outputs/apk/debug/app-debug.apk
